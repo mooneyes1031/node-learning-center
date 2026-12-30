@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dist-ssr/
+
+# test artifacts
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# local dev logs
+dev-server.log
+*.local
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# local workspace notes
+.workbuddy/

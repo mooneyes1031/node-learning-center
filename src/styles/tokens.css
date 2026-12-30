@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+
+  --ink: #181410;
+  --ink-soft: #2b251f;
+  --paper: #f4eee3;
+  --paper-deep: #ebe2d3;
+  --surface: #fffaf2;
+  --surface-soft: #f9f2e7;
+  --surface-muted: #f0e8da;
+
+  --muted: #6d6358;
+  --muted-soft: #74695c;
+  --line: rgba(24, 20, 16, 0.14);
+  --line-strong: rgba(24, 20, 16, 0.28);
+
+  --node: #2f7d32;
+  --node-deep: #225c25;
+  --node-soft: #e2efdf;
+  --teal: #0d746b;
+  --teal-soft: #dcece8;
+  --gold: #a96e1d;
+  --gold-deep: #956017;
+  --gold-bright: #d39a4a;
+  --gold-soft: #f4e7cf;
+  --green: #2e7351;
+  --green-soft: #e0eee4;
+  --danger: #b52f27;
+
+  --font-display: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Code", "Roboto Mono", "JetBrains Mono", Consolas, "Liberation Mono", monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 7px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(24, 20, 16, 0.06);
+  --shadow-md: 0 12px 34px rgba(24, 20, 16, 0.08);
+  --shadow-lg: 0 28px 80px rgba(24, 20, 16, 0.18);
+
+  --container: 1200px;
+  --header-height: 76px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --tok-comment: #a99b8c;
+  --tok-string: #e8b85c;
+  --tok-number: #86c7b6;
+  --tok-keyword: #eb746a;
+}
