@@ -2,8 +2,11 @@ import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitest/config'
 import vue from '@vitejs/plugin-vue'
 
+// 默认部署在域名根路径；GitHub Pages 项目站点等子路径场景通过 BASE_PATH 指定。
+const base = process.env.BASE_PATH || '/'
+
 export default defineConfig({
-  base: '/',
+  base,
   plugins: [vue()],
   resolve: {
     alias: {

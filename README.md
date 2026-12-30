@@ -82,6 +82,19 @@ server {
 - **压缩与缓存**：静态服务器开启 gzip 或 brotli 后首屏 JS 传输量可降到约三分之一；`/assets/` 下带哈希的文件适合长期不可变缓存，`index.html` 必须每次协商缓存，避免发版后仍引用旧资源。
 - **进度与域名**：学习进度按域名存在 `localStorage`，换域名或换浏览器不会自动带过去，需要用进度页的导出/导入 JSON 迁移。
 
+### 部署到 GitHub Pages
+
+仓库自带 `.github/workflows/deploy.yml`，推送到 `main` 后自动发布到 GitHub Pages 项目站点：
+
+- 线上地址：<https://mooneyes1031.github.io/node-learning-center/>（按你的 GitHub 用户名与仓库名生成）
+- 项目站点挂在子路径下：工作流构建时传入 `BASE_PATH=/<仓库名>/`，Vite 资源前缀与 Vue Router 的 `createWebHistory(import.meta.env.BASE_URL)` 会自动跟随；本地开发默认仍是 `/`
+- GitHub Pages 不支持服务端重写，工作流会把 `dist/index.html` 复制为 `dist/404.html`，直接访问 `/learn/js-values` 这类深链接时由 404 页交付应用，前端路由即可正常解析
+- 至少需要在仓库 Settings → Pages 中把 Source 设为 **GitHub Actions**（首次推送前已通过 API 配置好，如被重置按此改回）
+
+如果改用自定义域名或部署到其他平台根路径，把构建命令写成 `BASE_PATH=/ npm run build` 即可（默认就是 `/`）。
+
+`ci.yml` 会在每次 push 与 PR 上跑 `lint → typecheck → test → build`，并用本机 Chrome 跑 13 项 Playwright 冒烟用例，失败时上传 `test-results` 供排查。
+
 ## 可用脚本
 
 | 命令 | 说明 |
